@@ -50,3 +50,10 @@ See [the filter sweep data and notes](current/Executed_Results/Filter_Sweep_2026
 ## 25 November 2026 coauthor-review archive update
 
 The author sent the unchanged 16-page `SST_Paper1_Compact_Layout.docx` to Professor Tripathi for review. See [version and SHA-256 record](current/Manuscript/REVIEW_VERSION_2026-11-25.md). The exact new manuscript binary is retained in the author archive, not uploaded by this commit. Existing source files and simulation results are unchanged. For the additional 165 runs, the [case definitions](current/Executed_Results/Filter_Sweep_20261124/eleven_case_definitions.csv), [case-by-case trip matrix](current/Executed_Results/Filter_Sweep_20261124/trip_matrix_by_case.csv) and [saved-data verification script](current/Executed_Results/Filter_Sweep_20261124/verify_saved_csv.py) are now provided. No new simulation execution or publication is claimed.
+
+
+## 15 December 2026 manuscript status
+
+The current author-side manuscript is `SST_Paper1_IET_Figure_Count_Corrected.docx` (18 pages). The 25 November review record and earlier binaries are historical snapshots. The author confirms personal verification of the simulation results. This update records that confirmation; it does not represent a new simulation run or independent reproduction.
+
+Section 4.4 of the current manuscript reports 264 MATLAB protection-limit sensitivity runs and a MATLAB/C++ comparison for 132 tests at the 0.80 pu limit. The associated source and result files have not been verified as deposited in this repository. The latest manuscript binary and aligned Supporting Information are not included in this documentation update. Existing code, data and numerical results are unchanged. Plagiarism screening and final submission checks remain with the author. No hardware validation or journal acceptance is claimed.
